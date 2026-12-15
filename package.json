@@ -4,7 +4,7 @@
   "private": true,
   "sideEffects": false,
   "description": "Web app for Loquillo Finances",
-  "main": "index.js",
+  "main": "main.tsx",
   "license": "MIT",
   "scripts": {
     "start:dev": "vite dev",
@@ -30,6 +30,7 @@
     "lucide-react": "^0.575.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-router-dom": "^7.18.7",
     "tailwindcss": "^4.3.5",
     "tw-animate-css": "^1.3.4",
     "vite-tsconfig-paths": "^6.0.2"
